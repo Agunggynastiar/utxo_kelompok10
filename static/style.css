@@ -1,0 +1,73 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.glass {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.1);
+}
+
+.balance-card {
+    transition: 0.3s;
+}
+
+.balance-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(0,255,255,0.3);
+}
+
+.big-balance {
+    font-size: 50px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+.crypto-btn {
+    border-radius: 12px;
+    padding: 12px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.crypto-btn:hover {
+    transform: scale(1.05);
+}
+
+.block-card {
+    border-left: 5px solid #22d3ee;
+}
+
+.hash-text {
+    word-break: break-all;
+    color: #67e8f9;
+}
+
+.table-dark-custom {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.badge-unspent {
+    background: #22c55e;
+    padding: 8px 12px;
+    border-radius: 999px;
+}
+
+.badge-spent {
+    background: #ef4444;
+    padding: 8px 12px;
+    border-radius: 999px;
+}
